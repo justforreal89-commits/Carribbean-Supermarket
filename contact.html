@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Caribbean Supermarket</title>
+  <meta name="description" content="Contactez Caribbean Supermarket à Pétion-Ville (Haïti) : coordonnées, plan d'accès, horaires et formulaire pour commander un produit.">
+  <meta name="theme-color" content="#04346f">
+  <link rel="icon" href="imag/logo.png">
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="css/Page.css">
+  <link rel="stylesheet" href="css/nav-search.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top site-nav" data-bs-theme="light">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="imag/logo.png" alt="Caribbean Supermarket" class="logo">
+      </a>
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Nos Services</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contactez-nous</a></li>
+          <li class="nav-item"><a class="nav-link" href="projets.html">Nos Projets</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <main>
+
+
+    <!-- BANNIÈRE -->
+    <section class="page-hero text-center">
+      <div class="container">
+        <h1>Contact</h1>
+        <p class="page-title">Une question ? Parlons-en !</p>
+        <p class="page-lead">
+          Notre équipe est à votre écoute. Passez nous voir, appelez-nous
+          ou envoyez-nous un message.
+        </p>
+
+
+        <nav class="hero-links" aria-label="Accès rapide">
+          <a class="hero-link" href="#commande"><span aria-hidden="true">🛒</span> Commander un produit</a>
+          <a class="hero-link" href="#message"><span aria-hidden="true">✉️</span> Nous écrire</a>
+          <a class="hero-link" href="#plan"><span aria-hidden="true">📍</span> Nous trouver</a>
+        </nav>
+      </div>
+    </section>
+
+
+    <!-- RECHERCHE DU PRODUIT À COMMANDER -->
+    <section class="order-section section-pad" id="commande">
+      <div class="container">
+
+
+        <div class="text-center mb-5">
+          <h2 class="section-title d-inline-block">Quel produit souhaitez-vous commander ?</h2>
+          <p class="order-lead">
+            Recherchez un article, ajoutez-le à votre liste, puis envoyez-nous votre demande en un clic.
+          </p>
+        </div>
+
+
+        <div class="row g-4 g-lg-5">
+
+
+          <!-- Recherche -->
+          <div class="col-lg-7">
+            <div class="order-card h-100">
+              <label for="orderSearch" class="order-label">Rechercher un produit</label>
+
+
+              <div class="order-search">
+                <svg class="os-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path>
+                </svg>
+                <input type="search" id="orderSearch" placeholder="Ex. : riz, gâteau, shampoing…"
+                       autocomplete="off" aria-describedby="orderHint">
+                <button type="button" class="os-clear" id="orderSearchClear" aria-label="Effacer la recherche" hidden>×</button>
+              </div>
+
+
+              <!-- Catégories (remplies par contact.js si le catalogue est lu) -->
+              <div class="order-browse" id="orderBrowse" hidden>
+                <span class="order-sub">Ou parcourez par catégorie</span>
+                <div class="order-chips" id="orderChips"></div>
+              </div>
+
+
+              <ul class="order-results" id="orderResults" hidden></ul>
+                            <!-- Choix d'un article (ex. Shampooing, Savon, Gel douche…) -->
+              <div class="order-options" id="orderOptions" hidden>
+                <div class="oo-head">
+                  <button type="button" class="oo-back" id="ooBack">← Retour</button>
+                  <div class="oo-title">
+                    <strong id="ooTitle"></strong>
+                    <span id="ooCat"></span>
+                  </div>
+                </div>
+
+                <p class="oo-sub">Choisissez un ou plusieurs produits :</p>
+                <div class="oo-grid" id="ooGrid"></div>
+
+                <form class="oo-custom" id="ooCustom">
+                  <label for="ooCustomInput" class="visually-hidden">Autre produit</label>
+                  <input type="text" id="ooCustomInput" maxlength="80"
+                         placeholder="Autre produit de cette catégorie…" autocomplete="off">
+                  <button type="submit">Ajouter</button>
+                </form>
+              </div>
+              <p class="visually-hidden" id="orderStatus" role="status" aria-live="polite"></p>
+
+
+              <p class="order-hint" id="orderHint">
+                Vous ne trouvez pas votre produit ? Écrivez son nom et ajoutez-le quand même :
+                nous le chercherons pour vous.
+              </p>
+            </div>
+          </div>
+
+
+          <!-- Liste de commande -->
+          <div class="col-lg-5">
+            <aside class="order-list-card" aria-labelledby="orderListTitle">
+              <header class="ol-head">
+                <h3 id="orderListTitle">Ma liste de commande</h3>
+                <span class="ol-count" id="orderCount" aria-label="Nombre de produits">0</span>
+              </header>
+
+
+              <ul class="ol-items" id="orderItems"></ul>
+
+
+              <p class="ol-empty" id="orderEmpty">
+                <span aria-hidden="true">🧺</span>
+                Votre liste est vide. Ajoutez un produit pour commencer.
+              </p>
+
+
+              <div class="ol-actions">
+                <button type="button" class="btn btn-cta" id="orderSend" disabled>Envoyer ma demande</button>
+                <button type="button" class="ol-clear" id="orderClear" hidden>Vider la liste</button>
+              </div>
+            </aside>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- INFOS + FORMULAIRE -->
+    <section class="contact-section section-pad">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+
+
+          <!-- Colonne infos -->
+          <div class="col-lg-5">
+            <div class="contact-info h-100">
+              <h2 class="contact-heading">Nos coordonnées</h2>
+
+
+              <ul class="contact-list">
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">📍</span>
+                  <div>
+                    <span class="contact-label">Adresse</span>
+                    <span class="contact-value">51 Rue Métellus, Pétion-Ville, Port-au-Prince, Haïti</span>
+                  </div>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">📞</span>
+                  <div>
+                    <span class="contact-label">Téléphone</span>
+                    <a class="contact-value" href="tel:+50931333333">+(509) 3133-3333</a>
+                    <a class="contact-value" href="tel:+50931113333">+(509) 3111-3333</a>
+                  </div>
+                </li>
+                <li class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">✉️</span>
+                  <div>
+                    <span class="contact-label">Email</span>
+                    <a class="contact-value" href="mailto:info@caribbeansupermarketsa.com">info@caribbeansupermarketsa.com</a>
+                  </div>
+                </li>
+              </ul>
+
+
+              <h3 class="contact-subheading">Heures d'ouverture</h3>
+              <figure class="contact-hours">
+                <a href="imag/horaire.jpg" target="_blank" rel="noopener" aria-label="Agrandir l'image des horaires">
+                  <img src="imag/horaire.jpg" alt="Horaires du supermarché" class="contact-hours-img">
+                </a>
+              </figure>
+            </div>
+          </div>
+
+
+          <!-- Colonne formulaire -->
+          <div class="col-lg-7">
+            <div class="contact-card" id="message">
+              <h2 class="contact-heading">Envoyez-nous un message</h2>
+
+
+              <div class="form-error" id="formError" role="alert" hidden>
+                <strong>Oups, le message n'a pas pu être envoyé.</strong>
+                Réessayez dans un instant ou appelez-nous au
+                <a href="tel:+50931333333">+(509) 3133-3333</a>.
+              </div>
+
+
+              <div class="form-success" id="formSuccess" role="status" tabindex="-1" hidden>
+                <div class="fs-icon" aria-hidden="true">✓</div>
+                <h3>Merci, message envoyé !</h3>
+                <p>Notre équipe vous répondra dès que possible.</p>
+                <button type="button" class="btn btn-cta" id="formAgain">Envoyer un autre message</button>
+              </div>
+
+
+              <form class="contact-form" id="contactForm"
+                    action="https://formspree.io/f/VOTRE_ID" method="POST" novalidate>
+
+
+                <!-- Anti-spam (doit rester vide) + objet de l'email + liste de commande -->
+                <div class="hp" aria-hidden="true">
+                  <label>Ne pas remplir <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+                </div>
+                <input type="hidden" name="_subject" value="Nouveau message - Caribbean Supermarket">
+                <input type="hidden" name="commande" id="commandeField" disabled>
+
+
+                <div class="row g-3">
+
+
+                  <div class="col-md-6">
+                    <label for="nom" class="form-label">Nom complet *</label>
+                    <input type="text" class="form-control" id="nom" name="nom" autocomplete="name" required>
+                    <div class="invalid-feedback">Veuillez entrer votre nom.</div>
+                  </div>
+
+
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email *</label>
+                    <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                    <div class="invalid-feedback">Veuillez entrer un email valide.</div>
+                  </div>
+
+
+                  <div class="col-md-6">
+                    <label for="tel" class="form-label">Téléphone</label>
+                    <input type="tel" class="form-control" id="tel" name="telephone" autocomplete="tel">
+                  </div>
+
+
+                  <div class="col-md-6">
+                    <label for="sujet" class="form-label">Sujet *</label>
+                    <select class="form-select" id="sujet" name="sujet" required>
+                      <option value="" selected disabled>Choisir…</option>
+                      <option>Question générale</option>
+                      <option>Commande spéciale</option>
+                      <option>Services (pharmacie, Noël, etc.)</option>
+                      <option>Autre</option>
+                    </select>
+                    <div class="invalid-feedback">Veuillez choisir un sujet.</div>
+                  </div>
+
+
+                  <div class="col-12" id="orderNotice" hidden>
+                    <p class="order-notice">
+                      <span aria-hidden="true">📦</span>
+                      <span id="orderNoticeText"></span>
+                      <a href="#commande">Modifier</a>
+                    </p>
+                  </div>
+
+
+                  <div class="col-12">
+                    <label for="message-text" class="form-label">Message *</label>
+                    <textarea class="form-control" id="message-text" name="message" rows="6" maxlength="2000" required></textarea>
+                    <div class="d-flex justify-content-between gap-3">
+                      <div class="invalid-feedback">Veuillez écrire votre message.</div>
+                      <small class="msg-count ms-auto" id="msgCount">0 / 2000</small>
+                    </div>
+                  </div>
+
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-cta" id="submitBtn">Envoyer le message</button>
+                  </div>
+
+
+                </div>
+              </form>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CARTE -->
+    <section class="map-section section-pad pt-0" id="plan">
+      <div class="container">
+
+
+        <div class="text-center mb-5">
+          <h2 class="section-title d-inline-block">Où nous trouver ?</h2>
+          <p class="order-lead">Au cœur de Pétion-Ville, facile d'accès, avec un accueil chaleureux.</p>
+        </div>
+
+
+        <div class="map-card">
+
+
+          <div class="map-panel">
+            <span class="map-pin" aria-hidden="true">📍</span>
+            <h3>Caribbean Supermarket</h3>
+            <p>51 Rue Métellus<br>Pétion-Ville, Port-au-Prince, Haïti</p>
+
+
+            <div class="map-actions">
+              <a class="map-btn map-btn-primary"
+                 href="https://www.google.com/maps/dir/?api=1&destination=Caribbean+Supermarket%2C+51+Rue+M%C3%A9tellus%2C+P%C3%A9tion-Ville%2C+Ha%C3%AFti"
+                 target="_blank" rel="noopener">Itinéraire</a>
+              <a class="map-btn map-btn-ghost"
+                 href="https://www.google.com/maps/search/?api=1&query=Caribbean+Supermarket%2C+51+Rue+M%C3%A9tellus%2C+P%C3%A9tion-Ville%2C+Ha%C3%AFti"
+                 target="_blank" rel="noopener">Ouvrir dans Maps</a>
+            </div>
+          </div>
+
+
+          <div class="map-frame" data-map>
+            <iframe
+              src="https://www.google.com/maps?q=Caribbean+Supermarket%2C+51+Rue+M%C3%A9tellus%2C+P%C3%A9tion-Ville%2C+Ha%C3%AFti&hl=fr&output=embed"
+              title="Carte : Caribbean Supermarket, 51 Rue Métellus, Pétion-Ville"
+              loading="lazy" allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map-skeleton">Chargement de la carte…</div>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5">
+
+
+          <!-- Colonne 1 : marque -->
+          <div class="col-lg-4">
+            <h2 class="footer-brand">Caribbean <span>Supermarket</span></h2>
+            <p class="footer-text mb-4">La référence pour tous vos produits.</p>
+            <a class="footer-btn" href="contact.html">Contactez-nous</a>
+          </div>
+
+
+          <!-- Colonne 2 : coordonnées -->
+          <div class="col-md-6 col-lg-4">
+            <h3 class="footer-title">Nos coordonnées</h3>
+            <ul class="footer-list">
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/add.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Adresse</span>
+                  <span class="footer-item-value">51 Rue Métellus, Pétion-Ville, Port-au-Prince, Haïti</span>
+                </div>
+              </li>
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/email.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Email</span>
+                  <a class="footer-item-value" href="mailto:info@caribbeansupermarketsa.com">info@caribbeansupermarketsa.com</a>
+                </div>
+              </li>
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/whatssap.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Téléphone</span>
+                  <a class="footer-item-value" href="tel:+50931333333">+(509) 3133-3333</a>
+                  <a class="footer-item-value" href="tel:+50931113333">+(509) 3111-3333</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+
+          <!-- Colonne 3 : réseaux sociaux -->
+          <div class="col-md-6 col-lg-4">
+            <h3 class="footer-title">Suivez-nous</h3>
+            <ul class="footer-list">
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/tiktok.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">TikTok</span>
+                  <a class="footer-item-value" href="https://www.tiktok.com/discover/caribbean-market-haiti" target="_blank" rel="noopener">CaribbeanMarketHaiti</a>
+                </div>
+              </li>
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/ig.jpg" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Instagram</span>
+                  <a class="footer-item-value" href="https://www.instagram.com/caribbeansupermarketsa/?hl=en" target="_blank" rel="noopener">caribbeansupermarketsa</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Barre du bas -->
+    <div class="footer-bottom">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <small>&copy; Caribbean Supermarket. Tous droits réservés.</small>
+        <a href="#" class="footer-top-link">Retour en haut ↑</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Ordre important : Bootstrap, base.js, nav-search.js, puis le script de la page -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
+  <script src="js/base.js" defer></script>
+  <script src="js/nav-search.js" defer></script>
+  <script src="js/order.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

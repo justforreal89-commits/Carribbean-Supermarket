@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos services | Caribbean Supermarket</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/Page.css">
+  <link rel="stylesheet" href="css/services.css">
+
+
+  <!-- Active les animations seulement si JavaScript fonctionne -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+
+  <!-- NAVBAR (la barre de recherche est ajoutée ici par services.js) -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="imag/logo.png" alt="Caribbean Supermarket" class="logo">
+      </a>
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Nos Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contactez-nous</a></li>
+          <li class="nav-item"><a class="nav-link" href="projets.html">Nos Projets</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- BANNIÈRE -->
+  <header class="page-hero text-center">
+    <div class="container">
+      <h1>Nos services</h1>
+      <h2 class="page-title">Tout ce dont vous avez besoin, au même endroit</h2>
+      <p class="page-lead">Du frais du matin aux fêtes de fin d'année, découvrez nos univers gourmands et pratiques.</p>
+      <a href="#catalog" class="btn btn-cta btn-lg">Explorer nos rayons</a>
+    </div>
+  </header>
+
+
+  <main class="services-main">
+
+
+    <!-- CATÉGORIES (carrousel) -->
+    <section class="cat-rail-section">
+      <div class="container">
+        <div class="block-head">
+          <div>
+            <h2 class="block-title">Parcourez nos catégories</h2>
+            <p class="block-sub">Cliquez sur une catégorie pour afficher ses articles.</p>
+          </div>
+        </div>
+
+
+        <div class="cat-rail-wrap">
+          <div class="cat-rail" role="group" aria-label="Catégories">
+
+
+            <button type="button" class="cat-chip" data-cat="patisserie" aria-pressed="false">
+              <span class="chip-img"><img src="imag/tartelettes.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Pâtisserie</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="desserts" aria-pressed="false">
+              <span class="chip-img"><img src="imag/cakes.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Desserts</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="viandes" aria-pressed="false">
+              <span class="chip-img"><img src="imag/viandes.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Viandes</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="fruits-legumes" aria-pressed="false">
+              <span class="chip-img"><img src="imag/F.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Fruits &amp; légumes</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="boissons" aria-pressed="false">
+              <span class="chip-img"><img src="imag/boissons.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Boissons</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="maison" aria-pressed="false">
+              <span class="chip-img"><img src="imag/produits.png" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Maison</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="beaute" aria-pressed="false">
+              <span class="chip-img"><img src="imag/tr.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Beauté</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="pharmacie" aria-pressed="false">
+              <span class="chip-img"><img src="imag/pharma.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Pharmacie</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="scolaire" aria-pressed="false">
+              <span class="chip-img"><img src="imag/Back2school.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Scolaire</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="fetes" aria-pressed="false">
+              <span class="chip-img"><img src="imag/noel1.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Noël &amp; fêtes</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="sport" aria-pressed="false">
+              <span class="chip-img"><img src="imag/sport.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Sport</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+            <button type="button" class="cat-chip" data-cat="petfood" aria-pressed="false">
+              <span class="chip-img"><img src="imag/animal.jpg" alt="" draggable="false"></span>
+              <span class="chip-body"><span class="chip-name">Pet food</span><span class="chip-count">4 articles</span></span>
+            </button>
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CATALOGUE -->
+    <section class="catalog" id="catalog">
+      <div class="container">
+
+
+        <!-- Barre d'outils : recherche + compteur -->
+        <div class="toolbar">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <input type="search" id="searchInput" placeholder="Rechercher un article…" aria-label="Rechercher un article" autocomplete="off">
+          </div>
+          <div class="toolbar-right">
+            <span class="result-count" id="resultCount" aria-live="polite"></span>
+            <button type="button" class="reset-btn" id="resetBtn" hidden>Tout afficher</button>
+          </div>
+        </div>
+
+
+        <!-- ============ 1. PÂTISSERIE ============ -->
+        <section class="cat-section" id="patisserie" data-label="Pâtisserie boulangerie fournil">
+          <div class="cat-head" data-pop>
+            <div>
+               <span class="cat-kicker"> 🥐fournil</span>
+              <h2 class="cat-title">Pâtisserie &amp; boulangerie</h2>
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/tartelettes.jpg" alt="Tartelettes aux fruits" loading="lazy"><span class="p-badge">Fait maison</span></div>
+              <div class="p-body"><h3 class="p-title">Tartelettes aux fruits</h3><p class="p-meta">Fruits frais, crème pâtissière</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/bagtes.png" alt="Baguettes" loading="lazy"><span class="p-badge">Chaud du four</span></div>
+              <div class="p-body"><h3 class="p-title">Baguettes</h3><p class="p-meta">Croustillantes, cuites chaque jour</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/pates.jpg" alt="Pâtes fraîches" loading="lazy"><span class="p-badge">Frais</span></div>
+              <div class="p-body"><h3 class="p-title">Pâtes fraîches</h3><p class="p-meta">Préparées au fournil</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/Cr.jpg" alt="Croissants et pains au chocolat" loading="lazy"><span class="p-badge">Le matin</span></div>
+              <div class="p-body"><h3 class="p-title">Croissants &amp; pains au chocolat</h3><p class="p-meta">Pur beurre, feuilletés</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 2. DESSERTS ============ -->
+        <section class="cat-section" id="desserts" data-label="Desserts gâteaux glaces sucré">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">🍨 Sucré</span>
+              <h2 class="cat-title">Desserts</h2>
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/cakes.jpg" alt="Gâteaux festifs" loading="lazy"><span class="p-badge">Sur commande</span></div>
+              <div class="p-body"><h3 class="p-title">Gâteaux festifs</h3><p class="p-meta">Anniversaires et célébrations</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/cremeglacee.jpg" alt="Douceurs glacées" loading="lazy"><span class="p-badge">Frais</span></div>
+              <div class="p-body"><h3 class="p-title">Douceurs glacées</h3><p class="p-meta">Glaces, coupes et desserts frais</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/Cup.jpg" alt="Cupcakes et muffins" loading="lazy"><span class="p-badge">Gourmand</span></div>
+              <div class="p-body"><h3 class="p-title">Cupcakes &amp; muffins</h3><p class="p-meta">Petites parts, grand plaisir</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/kokiyol.jpg" alt="Douceurs haïtiennes" loading="lazy"><span class="p-badge">Local</span></div>
+              <div class="p-body"><h3 class="p-title">Douceurs haïtiennes</h3><p class="p-meta">Saveurs d'ici et d'ailleurs</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 3. VIANDES ============ -->
+        <section class="cat-section" id="viandes" data-label="Viandes boucherie poulet boeuf porc poisson">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">🥩 Boucherie</span>
+              <h2 class="cat-title">Viandes</h2>
+             
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/viandes.jpg" alt="Viandes fraîches" loading="lazy"><span class="p-badge">Frais du jour</span></div>
+              <div class="p-body"><h3 class="p-title">Viandes fraîches</h3><p class="p-meta">Bœuf, porc et cabri sélectionnés</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/viandes2.jpg" alt="Prêt à griller" loading="lazy"><span class="p-badge">Marinades</span></div>
+              <div class="p-body"><h3 class="p-title">Prêt à griller</h3><p class="p-meta">Coupe à la demande et marinades</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/Poulet.jpg" alt="Plats pré-cuisinés" loading="lazy"><span class="p-badge">Prêt à manger</span></div>
+              <div class="p-body"><h3 class="p-title">Plats pré-cuisinés</h3><p class="p-meta">Poulet et plats prêts à déguster</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/poisson.jpg" alt="Poissons et fruits de mer" loading="lazy"><span class="p-badge">Mer</span></div>
+              <div class="p-body"><h3 class="p-title">Poissons &amp; fruits de mer</h3><p class="p-meta">Arrivages frais</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 4. FRUITS ET LÉGUMES ============ -->
+        <section class="cat-section" id="fruits-legumes" data-label="Fruits légumes frais marché herbes salades">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">🥬 Frais du marché</span>
+              <h2 class="cat-title">Fruits &amp; légumes</h2>
+             
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/fandV.jpeg" alt="Légumes" loading="lazy"><span class="p-badge">Local</span></div>
+              <div class="p-body"><h3 class="p-title">Légumes</h3><p class="p-meta">Frais, choisis chaque matin</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/F.jpg" alt="Fruits tropicaux" loading="lazy"><span class="p-badge">Tropical</span></div>
+              <div class="p-body"><h3 class="p-title">Fruits tropicaux</h3><p class="p-meta">Mangue, ananas, banane</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/herb.jpg" alt="Herbes aromatiques" loading="lazy"><span class="p-badge">Parfumé</span></div>
+              <div class="p-body"><h3 class="p-title">Herbes aromatiques</h3><p class="p-meta">Persil, thym, basilic</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/salad.jpg" alt="Salades prêtes" loading="lazy"><span class="p-badge">Prêt à manger</span></div>
+              <div class="p-body"><h3 class="p-title">Salades prêtes</h3><p class="p-meta">Fraîches et préparées</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 5. BOISSONS ============ -->
+        <section class="cat-section" id="boissons" data-label="Boissons jus vin champagne vodka alcool energie">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">🥤 Étagères</span>
+              <h2 class="cat-title">Boissons</h2>
+             
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/DRINKS.jpg" alt="Vins, champagne et spiritueux" loading="lazy"><span class="p-badge">18 ans et +</span></div>
+              <div class="p-body"><h3 class="p-title">Vins &amp; spiritueux</h3><p class="p-meta">Champagne, vin, vodka</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/boissons.jpg" alt="Boissons sucrées et sans sucre" loading="lazy"><span class="p-badge">Rafraîchissant</span></div>
+              <div class="p-body"><h3 class="p-title">Sodas &amp; boissons</h3><p class="p-meta">Sucrées et sans sucre</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/jusnaturels.jpg" alt="Jus naturels" loading="lazy"><span class="p-badge">100 % naturel</span></div>
+              <div class="p-body"><h3 class="p-title">Jus naturels</h3><p class="p-meta">Pressés, sans conservateur</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/ED.jpg" alt="Boissons énergétiques" loading="lazy"><span class="p-badge">Énergie</span></div>
+              <div class="p-body"><h3 class="p-title">Boissons énergétiques</h3><p class="p-meta">Pour garder la forme</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 6. MAISON ============ -->
+        <section class="cat-section" id="maison" data-label="Maison articles ménagers entretien cuisine rangement linge déco">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">🏠 Maison</span>
+              <h2 class="cat-title">Articles de maison</h2>
+            
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/prod.png" alt="Produits d'entretien" loading="lazy"><span class="p-badge">Propre</span></div>
+              <div class="p-body"><h3 class="p-title">Entretien</h3><p class="p-meta">Produits de nettoyage</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/ucuisine.jpg" alt="Ustensiles de cuisine" loading="lazy"><span class="p-badge">Pratique</span></div>
+              <div class="p-body"><h3 class="p-title">Cuisine</h3><p class="p-meta">Ustensiles et accessoires</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/home.jpg" alt="Rangement" loading="lazy"><span class="p-badge">Organisé</span></div>
+              <div class="p-body"><h3 class="p-title">Rangement</h3><p class="p-meta">Boîtes, paniers et organisation</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/home2.jpg" alt="Linge et décoration" loading="lazy"><span class="p-badge">Confort</span></div>
+              <div class="p-body"><h3 class="p-title">Linge &amp; déco</h3><p class="p-meta">Pour un intérieur agréable</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 7. BEAUTÉ ============ -->
+        <section class="cat-section" id="beaute" data-label="Beauté cosmétiques soins maquillage parfums bébé hygiène">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">✨ Beauté</span>
+              <h2 class="cat-title">Produits cosmétiques</h2>
+          
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/tr.jpg" alt="Soins visage et corps" loading="lazy"><span class="p-badge">Soins</span></div>
+              <div class="p-body"><h3 class="p-title">Soins visage &amp; corps</h3><p class="p-meta">Crèmes, lotions et soins</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/makeup.jpg" alt="Maquillage" loading="lazy"><span class="p-badge">Tendance</span></div>
+              <div class="p-body"><h3 class="p-title">Maquillage</h3><p class="p-meta">Teint, yeux et lèvres</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/parfums.jpg" alt="Parfums" loading="lazy"><span class="p-badge">Élégance</span></div>
+              <div class="p-body"><h3 class="p-title">Parfums</h3><p class="p-meta">Pour elle et pour lui</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/baby.jpg" alt="Bébé et hygiène" loading="lazy"><span class="p-badge">Douceur</span></div>
+              <div class="p-body"><h3 class="p-title">Bébé &amp; hygiène</h3><p class="p-meta">Soins doux au quotidien</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 8. PHARMACIE ============ -->
+        <section class="cat-section" id="pharmacie" data-label="Pharmacie santé pansements vitamines compléments hygiène protection">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">💊 Santé</span>
+              <h2 class="cat-title">Produits pharmaceutiques</h2>
+             
+            </div>
+            <a href="contact.html" class="cat-link">Besoin d'aide ? <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/cas.jpg" alt="Premiers soins" loading="lazy"><span class="p-badge">Urgence</span></div>
+              <div class="p-body"><h3 class="p-title">Premiers soins</h3><p class="p-meta">Pansements et désinfectants</p><a href="contact.html" class="p-btn">Demander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/vit.jpg" alt="Vitamines et compléments" loading="lazy"><span class="p-badge">Bien-être</span></div>
+              <div class="p-body"><h3 class="p-title">Vitamines &amp; compléments</h3><p class="p-meta">Pour toute la famille</p><a href="contact.html" class="p-btn">Demander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/soap.jpg" alt="Hygiène" loading="lazy"><span class="p-badge">Quotidien</span></div>
+              <div class="p-body"><h3 class="p-title">Hygiène</h3><p class="p-meta">Savons, gels et soins</p><a href="contact.html" class="p-btn">Demander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/cdm.jpg" alt="Protection" loading="lazy"><span class="p-badge">Prévention</span></div>
+              <div class="p-body"><h3 class="p-title">Protection contre les IST/prevention grossesse</h3><p class="p-meta">preservatifs, Plan b </p><a href="contact.html" class="p-btn">Demander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 9. SCOLAIRE ============ -->
+        <section class="cat-section" id="scolaire" data-label="Scolaire rentrée école cahiers stylos sacs livres coloriage">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">🎒 Rentrée</span>
+              <h2 class="cat-title">Articles scolaires</h2>
+             
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/crayons.jpg" alt="Fournitures scolaires" loading="lazy"><span class="p-badge">Rentrée</span></div>
+              <div class="p-body"><h3 class="p-title">Fournitures</h3><p class="p-meta">Stylos, crayons et trousses</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/bags.jpg" alt="Sacs et cartables" loading="lazy"><span class="p-badge">Solide</span></div>
+              <div class="p-body"><h3 class="p-title">Sacs &amp; cartables</h3><p class="p-meta">Pour tous les âges</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/Back2school.jpg" alt="Cahiers et livres" loading="lazy"><span class="p-badge">Packs rentrée</span></div>
+              <div class="p-body"><h3 class="p-title">Cahiers &amp; livres</h3><p class="p-meta">Packs à prix doux</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/coloriage.jpg" alt="Coloriage et loisirs créatifs" loading="lazy"><span class="p-badge">Créatif</span></div>
+              <div class="p-body"><h3 class="p-title">Loisirs créatifs</h3><p class="p-meta">Coloriage, peinture, bricolage</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 10. NOËL & FÊTES ============ -->
+        <section class="cat-section" id="fetes" data-label="Noël fêtes saint-valentin décorations cadeaux chocolats sapin emballages">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">🎄 Fêtes</span>
+              <h2 class="cat-title">Noël &amp; autres fetes</h2>
+              
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/noel3.jpg" alt="Décorations de Noël" loading="lazy"><span class="p-badge">Noël</span></div>
+              <div class="p-body"><h3 class="p-title">Décorations de Noël</h3><p class="p-meta">Sapins, boules et guirlandes</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/stV.jpg" alt="Cadeaux de la Saint-Valentin" loading="lazy"><span class="p-badge">Saint-Valentin</span></div>
+              <div class="p-body"><h3 class="p-title">Cadeaux Saint-Valentin</h3><p class="p-meta">Roses, peluches et surprises</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/Halloween.png" alt="Chocolats et confiseries" loading="lazy"><span class="p-badge">Gourmand</span></div>
+              <div class="p-body"><h3 class="p-title">halloween</h3><p class="p-meta">sweets </p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/N.jpg" alt="Emballages cadeaux" loading="lazy"><span class="p-badge">Idées cadeaux</span></div>
+              <div class="p-body"><h3 class="p-title"> Cadeaux de Noel</h3><p class="p-meta">Enveloppes dans des papiers cadeaux</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 11. SPORT ============ -->
+        <section class="cat-section" id="sport" data-label="Sport protéines fitness équipements ballons gourdes">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">⚽ Sport</span>
+              <h2 class="cat-title">Sport &amp; fitness</h2>
+          
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/sport.jpg" alt="Protéines pour les sportifs" loading="lazy"><span class="p-badge">Performance</span></div>
+              <div class="p-body"><h3 class="p-title">Protéines</h3><p class="p-meta">Pour les sportifs</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/jersey.jpg" alt="Équipements sportifs" loading="lazy"><span class="p-badge">Équipement</span></div>
+              <div class="p-body"><h3 class="p-title">Équipements sportifs</h3><p class="p-meta">Pour s'entraîner partout</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/gg.png" alt="Ballons et jeux" loading="lazy"><span class="p-badge">Jeu</span></div>
+              <div class="p-body"><h3 class="p-title">Ballons &amp; jeux</h3><p class="p-meta">Football, basket et plus</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/bg.jpg" alt=" Accessoires" loading="lazy"><span class="p-badge">Accessoires</span></div>
+              <div class="p-body"><h3 class="p-title"> Accessoires</h3><p class="p-meta">Gourdes, sacs et bandeaux</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- ============ 12. PET FOOD ============ -->
+        <section class="cat-section" id="petfood" data-label="Pet food animaux chiens chats oiseaux tortues nourriture croquettes">
+          <div class="cat-head" data-pop>
+            <div>
+              <span class="cat-kicker">🐕 Pet food</span>
+              <h2 class="cat-title">Nourriture pour animaux</h2>
+          
+            </div>
+            <a href="contact.html" class="cat-link">Commander <span>→</span></a>
+          </div>
+          <div class="p-grid">
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/animal.jpg" alt="Nourriture pour chiens et chats" loading="lazy"><span class="p-badge">Chiens &amp; chats</span></div>
+              <div class="p-body"><h3 class="p-title">Chiens &amp; chats</h3><p class="p-meta">Croquettes et pâtées</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/Petfood.png" alt="Gamelles et friandises" loading="lazy"><span class="p-badge">Friandises</span></div>
+              <div class="p-body"><h3 class="p-title">Friandises &amp; accessoires</h3><p class="p-meta">Pour les récompenses</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/oie.jpg" alt="Nourriture pour oiseaux" loading="lazy"><span class="p-badge">Oiseaux</span></div>
+              <div class="p-body"><h3 class="p-title">Nourriture pour oiseaux</h3><p class="p-meta">Graines et mélanges</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+            <article class="p-card" data-pop>
+              <div class="p-media"><img src="imag/tortues.jpg" alt="Nourriture pour tortues" loading="lazy"><span class="p-badge">Tortues</span></div>
+              <div class="p-body"><h3 class="p-title">Nourriture pour tortues</h3><p class="p-meta">Aliments adaptés</p><a href="contact.html" class="p-btn">Commander <span aria-hidden="true">→</span></a></div>
+            </article>
+          </div>
+        </section>
+
+
+        <!-- Message si la recherche ne trouve rien -->
+        <div class="no-result" id="noResult" hidden>
+          <strong>Aucun article trouvé</strong>
+          <p>Essayez un autre mot, ou cliquez sur « Tout afficher ».</p>
+        </div>
+
+
+      </div>
+    </section>
+  </main>
+
+
+  <!-- APPEL À L'ACTION -->
+  <section class="cta-band text-center">
+    <div class="container">
+      <h2 class="mb-3">Une envie ? Un événement ?</h2>
+      <p class="mb-4">Écrivez-nous, nous préparons votre commande.</p>
+      <a href="contact.html" class="btn btn-cta btn-lg">Contactez-nous</a>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5">
+
+
+          <div class="col-lg-4">
+            <h2 class="footer-brand">Caribbean <span>Supermarket</span></h2>
+            <p class="footer-text mb-4">La référence pour tous vos produits.</p>
+            <a class="footer-btn" href="contact.html">Contactez-nous</a>
+          </div>
+
+
+          <div class="col-md-6 col-lg-4">
+            <h3 class="footer-title">Nos coordonnées</h3>
+            <ul class="footer-list">
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/add.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Adresse</span>
+                  <span class="footer-item-value">51 Rue Métellus, Pétion-Ville, Port-au-Prince, Haïti</span>
+                </div>
+              </li>
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/email.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Email</span>
+                  <a class="footer-item-value" href="mailto:info@caribbeansupermarketsa.com">info@caribbeansupermarketsa.com</a>
+                </div>
+              </li>
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/whatssap.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Téléphone</span>
+                  <a class="footer-item-value" href="tel:+50931333333">+(509) 3133-3333</a>
+                  <a class="footer-item-value" href="tel:+50931113333">+(509) 3111-3333</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+
+          <div class="col-md-6 col-lg-4">
+            <h3 class="footer-title">Suivez-nous</h3>
+            <ul class="footer-list">
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/tiktok.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">TikTok</span>
+                  <a class="footer-item-value" href="https://www.tiktok.com/discover/caribbean-market-haiti" target="_blank" rel="noopener">CaribbeanMarketHaiti</a>
+                </div>
+              </li>
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/ig.jpg" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Instagram</span>
+                  <a class="footer-item-value" href="https://www.instagram.com/caribbeansupermarketsa/?hl=en" target="_blank" rel="noopener">caribbeansupermarketsa</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+
+    <div class="footer-bottom">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <small>&copy; Caribbean Supermarket. Tous droits réservés.</small>
+        <a href="#" class="footer-top-link">Retour en haut ↑</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="js/base.js" defer></script>
+  <script src="js/nav-search.js" defer></script>
+  <script src="js/order.js" defer></script>
+  <script src="js/services.js" defer></script>
+</body>
+</html>

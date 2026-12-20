@@ -1,0 +1,1 @@
+window.CS_DATA = DATA;   // partagé avec contact.js

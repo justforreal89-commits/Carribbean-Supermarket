@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos projets | Caribbean Supermarket</title>
+  <meta name="description" content="Soutien aux producteurs haïtiens, dons aux fondations et produits faits maison : découvrez les projets de Caribbean Supermarket.">
+  <meta name="theme-color" content="#04346f">
+  <link rel="icon" href="imag/logo.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/Page.css">
+  <link rel="stylesheet" href="css/nav-search.css">
+  <link rel="stylesheet" href="css/projets.css">
+</head>
+<body>
+
+  <!-- NAVBAR (la barre de recherche est ajoutée dans #mainNav par js/nav-search.js) -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top site-nav" data-bs-theme="light">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="imag/logo.png" alt="Caribbean Supermarket" class="logo">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Nos Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contactez-nous</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="projets.html">Nos Projets</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- BANNIÈRE -->
+    <header class="page-hero text-center">
+      <div class="container">
+        <h1>Nos projets</h1>
+        <p class="page-title">Plus qu'un supermarché, un <span class="text-green">engagement</span></p>
+        <p class="page-lead">
+          Soutien aux producteurs locaux, solidarité et produits faits maison :
+          découvrez ce qui nous anime au quotidien.
+        </p>
+
+        <nav class="hero-links" aria-label="Aller à une section">
+          <a class="hero-link" href="#locaux"><span aria-hidden="true">🌴</span> Produits locaux</a>
+          <a class="hero-link" href="#solidarite"><span aria-hidden="true">🤝</span> Solidarité</a>
+          <a class="hero-link" href="#fait-maison"><span aria-hidden="true">👩‍🍳</span> Fait maison</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 1. SOUTIEN AUX PRODUITS LOCAUX -->
+    <section class="project-section" id="locaux">
+      <div class="container">
+        <div class="project-row">
+
+          <div class="project-text">
+            <span class="project-tag">Fait en Haïti</span>
+            <h2>Le soutien aux produits locaux</h2>
+            <p>
+              Nous mettons en avant les agriculteurs, artisans et producteurs haïtiens
+              sur nos étagères, pour faire vivre l'économie locale et vous offrir
+              des produits frais de chez nous.
+            </p>
+            <ul class="project-list">
+              <li>Des produits frais achetés directement auprès de producteurs locaux</li>
+              <li>Une vitrine pour les entrepreneurs haïtiens</li>
+              <li>Une économie locale plus forte, des emplois pour nos communautés</li>
+            </ul>
+          </div>
+
+          <figure class="img-frame">
+            <img src="imag/local.jpg" class="img-slot" alt="Produits locaux haïtiens chez Caribbean Supermarket" loading="lazy" decoding="async">
+            <figcaption class="img-ph">📷 Image à venir</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DONS DE PRODUITS -->
+    <section class="project-section project-section-alt" id="solidarite">
+      <div class="container">
+        <div class="donation-box">
+
+          <div class="donation-text">
+            <span class="project-tag project-tag-light">Solidarité</span>
+            <h2>Rien ne se perd, tout se partage</h2>
+            <p>
+              Les produits proches de leur date d'expiration, encore propres à la
+              consommation, ne sont pas jetés : nous les donnons à
+              <strong>Food for the Poor</strong>, à la crèche
+              <strong>Orphomina</strong> et à d'autres fondations qui viennent en aide
+              aux personnes dans le besoin. Ainsi, nous limitons le gaspillage et
+              nous soutenons ceux qui en ont le plus besoin.
+            </p>
+
+            <ul class="partner-chips" aria-label="Nos partenaires">
+              <li>Food for the Poor</li>
+              <li>Crèche Orphomina</li>
+              <li>Autres fondations</li>
+            </ul>
+          </div>
+
+          <figure class="img-frame">
+            <img src="imag/aa.jpg" class="img-slot" alt="Dons de produits à des fondations" loading="lazy" decoding="async">
+            <figcaption class="img-ph">📷 Image à venir</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PRODUITS PRÉPARÉS PAR CARIBBEAN -->
+    <section class="project-section" id="fait-maison">
+      <div class="container">
+        <div class="text-center mb-5 made-head">
+          <span class="project-tag">Fait maison</span>
+          <h2 class="made-title">Préparés par Caribbean</h2>
+          <p class="made-lead">Du frais, du naturel, préparé chaque jour dans nos cuisines.</p>
+        </div>
+
+        <div class="made-grid">
+
+          <article class="made-card">
+            <figure class="img-frame">
+              <img src="imag/ds.jpeg" class="img-slot" alt="Jus naturels préparés par Caribbean" loading="lazy" decoding="async">
+              <figcaption class="img-ph">📷 Image à venir</figcaption>
+            </figure>
+            <h3><span aria-hidden="true">🍹</span> Jus naturels</h3>
+            <p>Pressés à partir de vrais fruits, sans artifice.</p>
+          </article>
+
+          <article class="made-card">
+            <figure class="img-frame">
+              <img src="imag/FR.jpg" class="img-slot" alt="Plats de fruits frais coupés" loading="lazy" decoding="async">
+              <figcaption class="img-ph">📷 Image à venir</figcaption>
+            </figure>
+            <h3><span aria-hidden="true">🍉</span> Plats de fruits</h3>
+            <p>Des fruits frais coupés, prêts à déguster.</p>
+          </article>
+
+          <article class="made-card">
+            <figure class="img-frame">
+              <img src="imag/bagtes.png" class="img-slot" alt="Baguettes cuites sur place" loading="lazy" decoding="async">
+              <figcaption class="img-ph">📷 Image à venir</figcaption>
+            </figure>
+            <h3><span aria-hidden="true">🥖</span> Notre pain</h3>
+            <p>Nos baguettes cuites sur place, croustillantes à souhait.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- APPEL À L'ACTION -->
+    <section class="cta-band">
+      <div class="container text-center">
+        <h2>Un projet ? Une collaboration ?</h2>
+        <p>Producteurs, fondations, partenaires : parlons-en.</p>
+        <a href="contact.html" class="btn btn-cta btn-lg">Contactez-nous</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row g-5">
+
+          <!-- Colonne 1 : marque -->
+          <div class="col-lg-4">
+            <h2 class="footer-brand">Caribbean <span>Supermarket</span></h2>
+            <p class="footer-text mb-4">La référence pour tous vos produits.</p>
+            <a class="footer-btn" href="contact.html">Contactez-nous</a>
+          </div>
+
+          <!-- Colonne 2 : coordonnées -->
+          <div class="col-md-6 col-lg-4">
+            <h3 class="footer-title">Nos coordonnées</h3>
+            <ul class="footer-list">
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/add.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Adresse</span>
+                  <span class="footer-item-value">51 Rue Métellus, Pétion-Ville, Port-au-Prince, Haïti</span>
+                </div>
+              </li>
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/email.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Email</span>
+                  <a class="footer-item-value" href="mailto:info@caribbeansupermarketsa.com">info@caribbeansupermarketsa.com</a>
+                </div>
+              </li>
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/whatssap.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Téléphone</span>
+                  <a class="footer-item-value" href="tel:+50931333333">+(509) 3133-3333</a>
+                  <a class="footer-item-value" href="tel:+50931113333">+(509) 3111-3333</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Colonne 3 : réseaux sociaux -->
+          <div class="col-md-6 col-lg-4">
+            <h3 class="footer-title">Suivez-nous</h3>
+            <ul class="footer-list">
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/tiktok.png" alt=""></span>
+                <div>
+                  <span class="footer-item-label">TikTok</span>
+                  <a class="footer-item-value" href="https://www.tiktok.com/discover/caribbean-market-haiti" target="_blank" rel="noopener">CaribbeanMarketHaiti</a>
+                </div>
+              </li>
+              <li class="footer-item">
+                <span class="footer-icon"><img src="imag/ig.jpg" alt=""></span>
+                <div>
+                  <span class="footer-item-label">Instagram</span>
+                  <a class="footer-item-value" href="https://www.instagram.com/caribbeansupermarketsa/?hl=en" target="_blank" rel="noopener">caribbeansupermarketsa</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Barre du bas -->
+    <div class="footer-bottom">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <small>&copy; Caribbean Supermarket. Tous droits réservés.</small>
+        <a href="#" class="footer-top-link">Retour en haut ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ordre important : Bootstrap, base.js, nav-search.js, puis le script de la page -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/base.js" defer></script>
+  <script src="js/navesearch.js" defer></script>
+  <script src="js/projets.js" defer></script>
+</body>
+</html>

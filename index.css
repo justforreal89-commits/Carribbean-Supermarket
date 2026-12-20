@@ -1,0 +1,412 @@
+/* ==========================================================
+   HERO
+   ========================================================== */
+.hero {
+  min-height: 85vh;
+  color: var(--ice);
+  background:
+    linear-gradient(rgba(4, 52, 111, 0.55), rgba(4, 52, 111, 0.9)),
+    url("../imag/storefront1.jpg") center / cover no-repeat;
+}
+
+.hero-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  line-height: 1;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+  margin-bottom: 1.25rem;
+}
+
+/* "Caribbean": big */
+.hero-brand {
+  display: block;
+  font-size: clamp(2.6rem, 10.5vw, 8rem);
+  letter-spacing: 0.05em;
+}
+
+/* "Supermarket": about 3x smaller, green, widely spaced */
+.hero-brand-sub {
+  display: block;
+  margin-top: 0.6rem;
+  padding-left: 0.4em;            /* compensates the trailing letter-spacing: stays centered */
+  font-size: clamp(1rem, 3.4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: 0.4em;
+  color: var(--green);
+}
+
+.hero .lead {
+  color: var(--ice);
+  opacity: 0.9;
+  font-weight: bold;
+}
+
+@media (max-width: 767.98px) {
+  .hero { min-height: 70vh; }
+}
+
+/* ==========================================================
+   PRODUCTS: grid of 6 boxes (3 + 3), title under the image
+   ========================================================== */
+.products-section {
+  padding: 4rem 0;
+}
+/* Tagline under "Nos produits" */
+.section-subtitle {
+  margin: 0.75rem 0 0;
+  font-family: 'Dancing Script', cursive;
+  font-weight: 700;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  color: var(--green-dark);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   /* 3 on top, 3 below */
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 0.75rem 1.25rem;
+  text-align: center;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid rgba(4, 52, 111, 0.08);
+  border-bottom: 4px solid transparent;
+  border-radius: 1.25rem;
+  box-shadow: 0 6px 20px rgba(4, 52, 111, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.product-card:hover,
+.product-card:focus-visible {
+  transform: translateY(-8px);
+  border-bottom-color: var(--green);
+  box-shadow: 0 16px 32px rgba(4, 52, 111, 0.18);
+}
+
+/* Image frame: change aspect-ratio to change the shape of all images */
+.product-thumb {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--bg);
+  border-radius: 0;                    /* the card handles the corners */
+}
+
+.product-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;                   /* fills the frame, crops if needed */
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-thumb img {
+  transform: scale(1.08);
+}
+
+/* Title under the image */
+.product-title {
+  margin: 0;
+  padding: 1rem 0.75rem 1.25rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  line-height: 1.25;
+  color: var(--navy);
+}
+.product-title::after {                /* small green line */
+  content: "";
+  display: block;
+  width: 36px;
+  height: 3px;
+  margin: 0.6rem auto 0;
+  border-radius: 2px;
+  background: var(--green);
+  transition: width 0.3s;
+}
+
+.product-card:hover .product-title::after {
+  width: 60px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 767.98px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);   /* 2 columns: 3 rows */
+    gap: 1rem;
+  }
+  .product-title { font-size: 1rem; }
+}
+
+@media (max-width: 359.98px) {
+  .products-grid { grid-template-columns: 1fr; }
+}
+/* ==========================================================
+   CLIENTS SATISFAITS
+   ========================================================== */
+.happy-section {
+  padding: 4rem 0 5rem;
+  scroll-margin-top: var(--nav-h);
+}
+
+/* Bloc vert décalé derrière la photo */
+.happy-media {
+  position: relative;
+  isolation: isolate;
+  margin: 0 1rem 1rem 0;
+  aspect-ratio: 4 / 3;
+}
+
+.happy-media::before {
+  content: "";
+  position: absolute;
+  inset: 1rem -1rem -1rem 1rem;
+  z-index: -1;
+  background: var(--green);
+  border-radius: 1.5rem;
+}
+
+.happy-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1.5rem;
+}
+
+/* Cadre affiché tant que la photo est absente (classe ajoutée par index.js) */
+.happy-media.no-img {
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  text-align: center;
+  color: var(--navy);
+  font-weight: 700;
+  background: #e8f1f9;
+  border-radius: 1.5rem;
+}
+
+.happy-media.no-img img { display: none; }
+.happy-media.no-img::after { content: "Photo à ajouter : imag/clients.jpg"; }
+
+.happy-text .section-title::after {     /* trait aligné à gauche */
+  left: 0;
+  transform: none;
+}
+
+.happy-text p {
+  margin: 1rem 0;
+  font-size: 1.08rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.happy-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.happy-list li { padding: 0.35rem 0; }
+
+.happy-list li::before {
+  content: "✓";
+  margin-right: 0.75rem;
+  font-weight: 900;
+  color: var(--green-dark);
+}
+
+/* ==========================================================
+   REVIEWS
+   ========================================================== */
+.reviews-section {
+  padding: 5rem 0;
+  color: #fff;
+  background: linear-gradient(160deg, var(--navy) 0%, var(--navy-dark) 100%);
+}
+
+.reviews-tag {
+  display: inline-block;
+  padding: 0.35rem 0.95rem;
+  margin-bottom: 1rem;
+  font-weight: 800;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--green);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(12, 213, 49, 0.5);
+  border-radius: 50px;
+}
+
+.reviews-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin-bottom: 0.75rem;
+}
+
+.reviews-summary {
+  margin: 0;
+  font-weight: 600;
+  color: #d8e6f3;
+}
+
+.reviews-summary .stars {
+  color: #ffb400;
+  letter-spacing: 0.1em;
+  margin-right: 0.4rem;
+}
+
+/* ---------- Carousel ---------- */
+.reviews-carousel {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.reviews-viewport {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  touch-action: pan-y;            /* vertical scroll stays, horizontal swipe goes to JS */
+}
+
+.reviews-track {
+  --per-view: 1;                  /* read by index.js */
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+@media (min-width: 768px)  { .reviews-track { --per-view: 2; } }
+@media (min-width: 1200px) { .reviews-track { --per-view: 3; } }
+
+.review-slide {
+  flex: 0 0 calc(100% / var(--per-view));
+  padding: 0.75rem;
+  box-sizing: border-box;
+}
+
+.review-card {
+  position: relative;
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.75rem 1.5rem;
+  color: var(--text);
+  background: #fff;
+  border-radius: 1.5rem;
+  border-bottom: 4px solid var(--green);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.25);
+}
+
+.review-card::before {
+  content: "“";
+  position: absolute;
+  top: 0.5rem;
+  right: 1.4rem;
+  font-family: Georgia, serif;
+  font-size: 5rem;
+  line-height: 1;
+  color: rgba(12, 213, 49, 0.28);
+}
+
+.review-stars {
+  margin-bottom: 0.9rem;
+  font-size: 1.15rem;
+  letter-spacing: 0.1em;
+  color: #ffb400;
+}
+
+.review-text {
+  flex: 1;
+  margin: 0 0 1.5rem;
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid rgba(4, 52, 111, 0.1);
+}
+
+.review-avatar {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  font-size: 1.1rem;
+  color: var(--navy);
+  background: var(--green);
+  border-radius: 50%;
+}
+
+.review-name    { display: block; font-weight: 800; color: var(--navy); }
+.review-service { display: block; font-size: 0.85rem; color: var(--muted); }
+
+/* ---------- Arrows and dots ---------- */
+.reviews-arrow {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  padding: 0 0 4px;
+  font-size: 1.8rem;
+  line-height: 1;
+  color: var(--navy);
+  background: var(--green);
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.reviews-arrow:hover {
+  background: #fff;
+  transform: scale(1.08);
+}
+
+.reviews-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.reviews-dots button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+  transition: width 0.3s, background-color 0.3s;
+}
+
+.reviews-dots button.active {
+  width: 28px;
+  background: var(--green);
+}
+
+@media (max-width: 575.98px) {
+  .reviews-section { padding: 3.5rem 0; }
+  .reviews-arrow { display: none; }     /* swipe + dots on phones */
+}
